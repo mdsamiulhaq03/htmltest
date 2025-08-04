@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+	</head>
+	<body>
+		<header>This is my header</header>
+		<hr />
+		<main>
+			Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe cum quod
+			velit dicta! Repellendus quidem officiis doloremque deleniti repudiandae
+			iusto!
+			<section>Technologies : HTML/CSS</section>
+			<section>Courses : OS/HTML</section>
+			<section>Hobbies : Reading, Coding</section>
+			<section>
+				<article>
+					Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque,
+					soluta? Asperiores cum doloribus harum nulla, vitae ab tempore debitis
+					blanditiis.
+				</article>
+			</section>
+
+			<ul>
+				<li>Cycle</li>
+				<li>Run</li>
+				<li>Swim</li>
+			</ul>
+
+			<table border="1">
+				<caption>
+					My Table
+				</caption>
+				<tr>
+					<th>Name</th>
+					<th>Age</th>
+					<th>Country</th>
+				</tr>
+				<tr>
+					<td>John Doe</td>
+					<td>30</td>
+					<td>USA</td>
+				</tr>
+				<tr>
+					<td>Jane Smith</td>
+					<td>25</td>
+					<td>UK</td>
+				</tr>
+				<td colspan="3" align="center">
+					<strong>Total: 55</strong>
+				</td>
+			</table>
+			<hr />
+			<form action="check.php">
+				<label for="UserName">UserName:</label>
+				<input
+					type="text"
+					id="UserName"
+					name="UserName"
+					placeholder="Email"
+					required="true"
+				/><br />
+				<label for="userpassword">Password:</label>
+				<input
+					type="password"
+					id="userpassword"
+					name="userpassword"
+					placeholder="Password"
+					required="true"
+				/><br />
+				<label for="Calender"></label>
+				<input type="date" id="Calender" name="Calender" /><br />
+				<label for="File"></label>
+				<input
+					type="file"
+					id="File"
+					name="File"
+					accept=".pdf,.doc,.docx"
+				/><br />
+				<label for="Color"></label>
+				<input type="color" id="Color" name="Color" /><br />
+				<label for="Price Range"></label>
+				<input type="range" id="Range" name="Range" min="1" max="10" /><br />
+				<label for="submit"></label>
+				<label for="PokeME"></label>
+				<input type="button" value="Poke Me!" />
+
+				<label>Gender:</label>
+				<input type="radio" id="male" name="gender" value="Male" />
+				<label for="male">Male</label>
+				<input type="radio" id="female" name="gender" value="Female" />
+				<label for="female">Female</label>
+				<input type="radio" id="other" name="gender" value="Other" />
+				<label for="other">Other</label>
+				<br />
+
+				<input type="submit" value="submit" />
+			</form>
+		</main>
+	</body>
+</html>
